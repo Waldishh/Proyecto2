@@ -1,0 +1,206 @@
+
+
+
+/* Inicio.css */
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9fafb;
+  color: #333;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Contenedor principal ocupa todo el ancho */
+.usuarios-container {
+  width: 100vw;
+  padding: 2rem 3rem;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  min-height: 100vh;
+  overflow-x: auto;
+}
+
+/* Título */
+.usuarios-container h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1f2937; /* gris oscuro */
+}
+
+/* Input de búsqueda */
+.input-busqueda {
+  display: block;
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto 2.5rem auto;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1.8px solid #3b82f6; /* azul vivo */
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.input-busqueda::placeholder {
+  color: #9ca3af;
+}
+
+.input-busqueda:focus {
+  outline: none;
+  border-color: #2563eb;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+}
+
+/* Wrapper para scroll horizontal */
+.tabla-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.05);
+}
+
+/* Tabla */
+.tabla-usuarios {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px; /* separación vertical entre filas */
+  font-size: 0.95rem;
+  min-width: 900px;
+}
+
+/* Encabezado tabla */
+.tabla-usuarios thead tr {
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(37, 99, 235, 0.2);
+}
+
+/* Celdas del encabezado */
+.tabla-usuarios th {
+  padding: 1rem 1.25rem;
+  text-align: left;
+  user-select: none;
+  white-space: nowrap;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+/* Filas de cuerpo */
+.tabla-usuarios tbody tr {
+  background-color: #f9fafb;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  border-radius: 0.5rem;
+}
+
+/* Hover fila */
+.tabla-usuarios tbody tr:hover {
+  background-color: #e0e7ff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* Celdas cuerpo */
+.tabla-usuarios td {
+  padding: 1rem 1.25rem;
+  vertical-align: middle;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #374151; /* gris oscuro */
+}
+
+/* Anchos personalizados */
+.tabla-usuarios th:nth-child(1),
+.tabla-usuarios td:nth-child(1) {
+  width: 60px;
+  text-align: center;
+}
+
+.tabla-usuarios th:nth-child(2),
+.tabla-usuarios td:nth-child(2) {
+  width: 140px;
+}
+
+.tabla-usuarios th:nth-child(3),
+.tabla-usuarios td:nth-child(3),
+.tabla-usuarios th:nth-child(4),
+.tabla-usuarios td:nth-child(4) {
+  width: 130px;
+}
+
+.tabla-usuarios th:nth-child(5),
+.tabla-usuarios td:nth-child(5) {
+  width: 220px;
+}
+
+.tabla-usuarios th:nth-child(6),
+.tabla-usuarios td:nth-child(6) {
+  width: 120px;
+}
+
+.tabla-usuarios th:nth-child(7),
+.tabla-usuarios td:nth-child(7),
+.tabla-usuarios th:nth-child(8),
+.tabla-usuarios td:nth-child(8) {
+  width: 100px;
+  text-transform: capitalize;
+  text-align: center;
+}
+
+.tabla-usuarios th:nth-child(9),
+.tabla-usuarios td:nth-child(9),
+.tabla-usuarios th:nth-child(10),
+.tabla-usuarios td:nth-child(10) {
+  width: 160px;
+  text-align: center;
+}
+
+/* Mensajes de texto */
+p {
+  text-align: center;
+  color: #6b7280;
+  
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .usuarios-container {
+    padding: 1rem 1.5rem;
+  }
+
+  .input-busqueda {
+    max-width: 100%;
+  }
+
+  .tabla-usuarios {
+    min-width: unset;
+    font-size: 0.85rem;
+  }
+
+  .tabla-usuarios th,
+  .tabla-usuarios td {
+    padding: 0.7rem 0.8rem;
+  }
+
+  .tabla-usuarios th:nth-child(5) {
+    width: auto; /* Para mejor ajuste en móvil */
+  }
+}
